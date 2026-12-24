@@ -1,17 +1,17 @@
 - title: STARSEM
   year: 2027
   id: starsem27
-  link: https://starsem2027.github.io/
-  deadline: '2027-02-13 23:59:59'
+  link: https://starsem-2027.github.io/
+  deadline: '2027-04-30 23:59:59'
   abstract_deadline: TBA
   timezone: UTC-12
-  place: TBA
-  date: July 06, 2027
-  start: '2027-07-06'
-  end: '2027-07-06'
+  place: Kyoto, Japan
+  date: August 17-22, 2027
+  start: '2027-08-17'
+  end: '2027-08-22'
   sub:
   - NLP
-  note: Predicted deadline based on historical STARSEM pattern (past deadlines — 2026 Feb 13, 2025 May 30, 2023 Mar 24). Please verify on the official conference website. More info <a href='https://starsem2027.github.io/'>here</a>.
+  note: Predicted — official CFP announces direct submission in April 2027 (11:59pm AoE, via OpenReview, not ARR); exact day not yet announced (placeholder April 30). One-day conference co-located at ACL 2027 in Kyoto. More info <a href='https://starsem-2027.github.io/calls/'>here</a>.
 - title: STARSEM
   year: 2026
   id: starsem2026
