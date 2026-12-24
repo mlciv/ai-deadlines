@@ -2,19 +2,18 @@
   year: 2027
   id: bea27
   link: https://sig-edu.org/bea/2027
-  deadline: '2027-04-17 23:59:59'
-  abstract_deadline: TBA
+  deadline: '2027-02-05 23:59:59'
   timezone: UTC-12
-  place: TBA
-  date: July 31, 2027
-  start: '2027-07-31'
-  end: '2027-08-01'
+  place: San Francisco, California, USA
+  date: June 1-5, 2027
+  start: '2027-06-01'
+  end: '2027-06-05'
   sub:
   - NLP
   - ML
   - CV
   - EDU
-  note: Predicted deadline based on historical BEA pattern (past deadlines — 2025 Apr 17, 2025 Apr 17). Please verify on the official conference website. More info <a href='https://sig-edu.org/bea/2027'>here</a>.
+  note: Official dates — paper submission February 5, 2027 (AoE), notification April 2. Co-located with NAACL 2027 (workshop day within June 1-5 TBD). More info <a href='https://sig-edu.org/bea/2027'>here</a>.
 - title: BEA
   year: 2026
   id: bea2026

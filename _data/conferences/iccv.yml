@@ -1,16 +1,17 @@
 - title: ICCV
   year: 2027
   id: iccv27
-  link: https://iccv.thecvf.com/
-  deadline: '2027-03-07 23:59:59'
+  link: https://iccv.thecvf.com/Conferences/2027/Dates
+  deadline: '2027-03-11 23:59:59'
+  abstract_deadline: '2027-03-04 23:59:59'
   timezone: UTC-12
   place: Hong Kong
-  date: October 2027
-  start: '2027-10-02'
-  end: '2027-10-08'
+  date: October 3-7, 2027
+  start: '2027-10-03'
+  end: '2027-10-07'
   hindex: 256
   sub: ['CV']
-  note: Predicted deadline based on historical ICCV biennial pattern (past deadlines — 2025 Mar 7, 2023 Mar 8). Host city Hong Kong confirmed by CVF; dates and deadline not yet announced. Please verify on the official conference website. More info <a href='https://www.thecvf.com/?page_id=100'>here</a>.
+  note: Official dates — paper enrollment March 4, submission March 11, 2027 (AoE). Workshops Oct 3-4, main conference Oct 5-7. More info <a href='https://iccv.thecvf.com/Conferences/2027/Dates'>here</a>.
 - title: ICCV
   year: 2025
   id: iccv25

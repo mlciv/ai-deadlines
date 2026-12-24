@@ -2,16 +2,16 @@
   year: 2027
   id: conll27
   link: https://conll.org/
-  deadline: '2027-02-19 23:59:59'
+  deadline: '2027-03-18 23:59:59'
   timezone: UTC-12
-  place: TBA
-  date: July 3-4, 2027
-  start: '2027-07-03'
-  end: '2027-07-04'
+  place: Kyoto, Japan
+  date: August 18-19, 2027
+  start: '2027-08-18'
+  end: '2027-08-19'
   hindex: 44
   sub:
   - NLP
-  note: Predicted deadline based on historical CoNLL pattern (past deadlines — 2026 Feb 19, 2023 Jun 30, 2020 Jul 17). Please verify on the official conference website. More info <a href='https://conll.org/'>here</a>.
+  note: Official dates — direct submission via OpenReview by March 18, 2027 (AoE), notification May 20. Co-located with ACL 2027. More info <a href='https://conll.org/'>here</a>.
 - title: CoNLL
   year: 2026
   id: conll26
