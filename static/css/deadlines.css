@@ -480,14 +480,14 @@ footer a:hover {
   white-space: nowrap;
 }
 
-.footer-autoupdate {
+.autoupdate-status {
   display: inline-block;
   margin-top: 6px;
   font-size: 12px;
   color: #6b7280;
 }
 
-.footer-autoupdate img {
+.autoupdate-status img {
   vertical-align: middle;
   margin-left: 2px;
 }

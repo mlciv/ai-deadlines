@@ -19,6 +19,14 @@
                   {{ site.description }}.
                   Missing or outdated? <a target="_blank" href="//github.com/{{ site.github_username }}/{{ site.github_repo }}/blob/{{ site.github_branch | default: 'gh-pages' }}/CONTRIBUTING.md">Add or fix a conference</a> — it takes about two minutes, no coding needed.
                 </div>
+                <div class="meta col-12">
+                  <span class="autoupdate-status" title="Predicted deadlines are re-verified against official calls for papers every week by an automated Claude Code job. This badge shows the latest run status.">
+                    Deadlines auto-verified weekly ·
+                    <a href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}/actions/workflows/weekly-predicted-update.yml">
+                      <img src="https://github.com/{{ site.github_username }}/{{ site.github_repo }}/actions/workflows/weekly-predicted-update.yml/badge.svg" alt="Weekly predicted-deadline update status" height="18" style="vertical-align: middle;">
+                    </a>
+                  </span>
+                </div>
             </div>
             <br>
             <div class="row">
