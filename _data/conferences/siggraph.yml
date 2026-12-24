@@ -2,8 +2,8 @@
   year: 2027
   id: siggraph27
   link: https://s2027.siggraph.org/
-  deadline: '2027-01-24 23:59:59'
-  abstract_deadline: TBA
+  deadline: '2027-01-28 22:00:00'
+  abstract_deadline: '2027-01-21 22:00:00'
   timezone: GMT
   place: Anaheim, CA, USA
   date: August 8-12, 2027
@@ -11,7 +11,7 @@
   end: '2027-08-12'
   sub:
   - CG
-  note: Predicted deadline based on historical SIGGRAPH pattern (past deadlines — 2025 Jan 24, 2024 Jan 24, 2023 Jan 24). Venue and dates confirmed (Anaheim, Aug 8-12), paper deadline not yet announced. Please verify on the official conference website. More info <a href='https://s2027.siggraph.org/'>here</a>.
+  note: Official Technical Papers dates — submission form Jan 21, paper Jan 28, upload Jan 29, 2027 (all 22:00 UTC). More info <a href='https://s2027.siggraph.org/program/technical-papers/'>here</a>.
 - title: SIGGRAPH
   year: 2026
   id: siggraph26

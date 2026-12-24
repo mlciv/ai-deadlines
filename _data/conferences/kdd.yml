@@ -1,9 +1,9 @@
 - title: KDD-2
   year: 2027
   id: kdd26-227
-  link: https://kdd2027.kdd.org/
-  deadline: '2027-02-10 23:59:59'
-  abstract_deadline: TBA
+  link: https://kdd2027.kdd.org/research-track-call-for-papers/
+  deadline: '2027-01-25 23:59:59'
+  abstract_deadline: '2027-01-18 23:59:59'
   timezone: UTC-12
   place: San Jose, California, USA
   date: August 1-5, 2027
@@ -11,7 +11,7 @@
   end: '2027-08-05'
   sub:
   - DM
-  note: Predicted deadline based on historical KDD-2 pattern (past deadlines — 2026 Feb 10, 2025 Feb 10). Please verify on the official conference website. More info <a href='https://kdd2027.kdd.org/'>here</a>.
+  note: Official Research Track second cycle — abstract Jan 18, paper Jan 25, 2027 (AoE). Notification May 3, 2027. More info <a href='https://kdd2027.kdd.org/research-track-call-for-papers/'>here</a>.
 - title: KDD-2
   year: 2026
   id: kdd26-2

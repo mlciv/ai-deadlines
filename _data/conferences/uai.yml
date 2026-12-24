@@ -2,15 +2,15 @@
   year: 2027
   id: uai27
   link: https://www.auai.org/uai2027/
-  deadline: '2027-02-25 23:59:59'
+  deadline: '2027-02-26 23:59:59'
   timezone: UTC-12
-  place: TBA
-  date: July 2027
-  start: 2027-07-01
-  end: 2027-07-31
+  place: Toronto, Canada
+  date: August 16-20, 2027
+  start: '2027-08-16'
+  end: '2027-08-20'
   sub:
   - ML
-  note: Predicted deadline based on historical UAI pattern (past deadlines — 2026 Feb 25, 2025 Jan 5, 2024 Feb 9). Please verify on the official conference website. More info <a href='https://www.auai.org/uai2027/'>here</a>.
+  note: Official dates — paper submission Feb 26, 2027 (AoE), author notification June 1. More info <a href='https://www.auai.org/uai2027/call_for_papers'>here</a>.
 - title: UAI
   year: 2026
   id: uai26

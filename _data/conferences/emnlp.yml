@@ -2,15 +2,15 @@
   year: 2027
   id: emnlp27
   link: https://2027.emnlp.org/
-  deadline: '2027-05-25 23:59:59'
+  deadline: '2027-04-05 23:59:59'
   timezone: UTC-12
-  place: TBA
-  date: October 24-29, 2027
-  start: '2027-10-24'
-  end: '2027-10-29'
+  place: Riviera Maya, Mexico
+  date: November 2-7, 2027
+  start: '2027-11-02'
+  end: '2027-11-07'
   sub:
   - NLP
-  note: Predicted deadline based on historical EMNLP pattern (past deadlines — 2026 May 25, 2025 May 19, 2024 Jun 15). Please verify on the official conference website. More info <a href='https://2027.emnlp.org/'>here</a>.
+  note: Official ARR submission deadline April 5, 2027 (site gives no time zone, AoE assumed per ARR practice). Full call for papers and commitment date not yet announced. More info <a href='https://2027.emnlp.org/'>here</a>.
 - title: EMNLP
   year: 2026
   id: emnlp26

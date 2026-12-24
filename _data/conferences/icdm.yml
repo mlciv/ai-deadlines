@@ -2,17 +2,17 @@
   year: 2027
   id: icdm27
   full_name: IEEE International Conference on Data Mining
-  link: http://icdm2027.neu.edu.cn/
+  link: https://icdm2027-website.onrender.com/
   deadline: '2027-06-06 23:59:59'
   abstract_deadline: TBA
   timezone: AoE
-  place: TBA
-  date: November 12-15, 2027
-  start: '2027-11-12'
-  end: '2027-11-15'
+  place: Brisbane, Australia
+  date: November 15-18, 2027
+  start: '2027-11-15'
+  end: '2027-11-18'
   sub:
   - DM
-  note: Predicted deadline based on historical ICDM pattern (past deadlines — 2026 Jun 6, 2025 Jun 6, 2024 Jun 14). Please verify on the official conference website. More info <a href='http://icdm2027.neu.edu.cn/'>here</a>.
+  note: Predicted deadline based on historical ICDM pattern (past deadlines — 2026 Jun 6, 2025 Jun 6, 2024 Jun 14). A preliminary ICDM 2027 site lists Brisbane, Nov 15-18 and a June 6 paper deadline, but the full call for papers is not yet out. More info <a href='https://icdm2027-website.onrender.com/'>here</a>.
 - title: ICDM
   year: 2026
   id: icdm26

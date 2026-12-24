@@ -27,7 +27,7 @@
   place: TBA
   date: TBA
   sub: ['NLP']
-  note: Predicted — estimated ARR May 2027 cycle, likely committing to EMNLP 2027 and AACL 2027 (by analogy with the May 2026 cycle). Based on the ARR 10-week (70-day) cadence. Please verify on the official ARR dates page. More info <a href='https://aclrollingreview.org/dates'>here</a>.
+  note: Predicted — estimated ARR May 2027 cycle, commitment venues to be confirmed. Based on the ARR 10-week (70-day) cadence. Please verify on the official ARR dates page. More info <a href='https://aclrollingreview.org/dates'>here</a>.
 - title: ARR-Mar
   year: 2027
   id: arr2703
@@ -37,7 +37,7 @@
   place: TBA
   date: TBA
   sub: ['NLP']
-  note: Predicted — estimated ARR March 2027 cycle, based on the ARR 10-week (70-day) cadence (2026 cycles — Jan 5, Mar 16, May 25, Aug 3, Oct 12). Commitment venues to be confirmed. More info <a href='https://aclrollingreview.org/dates'>here</a>.
+  note: Predicted — estimated ARR March 2027 cycle, based on the ARR 10-week (70-day) cadence (2026 cycles — Jan 5, Mar 16, May 25, Aug 3, Oct 12). Commitment venues to be confirmed. EMNLP 2027 lists April 5, 2027 as its ARR submission deadline, so this cycle may fall later than estimated. More info <a href='https://aclrollingreview.org/dates'>here</a>.
 - title: ARR-Jan
   year: 2027
   id: arr2701
