@@ -1,4 +1,4 @@
-## AI Deadlines [![Build Status](https://travis-ci.com/abhshkdz/ai-deadlines.svg?branch=gh-pages)](https://travis-ci.com/abhshkdz/ai-deadlines)
+## AI Deadlines [![Weekly predicted-deadline update](https://github.com/mlciv/ai-deadlines/actions/workflows/weekly-predicted-update.yml/badge.svg)](https://github.com/mlciv/ai-deadlines/actions/workflows/weekly-predicted-update.yml)
 
 Countdown timers to keep track of a bunch of CV/NLP/ML/RO conference deadlines.
 
